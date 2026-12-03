@@ -17,7 +17,7 @@ TOPDIR ?= $(CURDIR)
 include $(DEVKITPRO)/libnx/switch_rules
 
 TARGET      := sd2_nx
-APP_TITLE   := sd2_nx
+APP_TITLE   := Soda Dungeon 2
 APP_AUTHOR  := LaLemniscata
 APP_VERSION := 0.0.1
 APP_ICON    := $(TOPDIR)/icon.jpg

@@ -7,7 +7,7 @@
 
 #include "sd2_config.h"
 
-Sd2Config sd2_config = { 0, 60, 12.0f, 0 };
+Sd2Config sd2_config = { 0, 60, 18.0f, 0 };
 
 static const char DEFAULT_TEXT[] =
   "# sd2_nx settings. Lines starting with # are ignored.\n"
@@ -17,7 +17,7 @@ static const char DEFAULT_TEXT[] =
   "# Frame rate: 60 or 30. 30 saves battery and heat.\n"
   "fps=60\n"
   "# Cursor speed with the left stick, in pixels per frame at 720p.\n"
-  "cursor_speed=12\n"
+  "cursor_speed=18\n"
   "# 1 uses the game's own cursor, 0 the port's arrow.\n"
   "game_cursor=0\n";
 
